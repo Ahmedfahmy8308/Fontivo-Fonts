@@ -5,6 +5,12 @@ All notable changes to the Fontivo Fonts distribution infrastructure will be doc
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.4] - 2026-12-24 (Compatible with Fontivo Desktop v1.2.4)
+
+### Added
+- Added additive Cloud Pack #16 (`pack-essential-016`, `fontivo-essential-016.zip`, 641 curated open-licensed Essential Designer fonts across 139 families, 42.22 MB compressed) on GitHub Release `v1.0.4` without modifying Packs `001`–`015` (still hosted untouched on `v1.0.3`).
+- Updated `recommendedFontivoAppVersion: "1.2.4"` in `Manifests/manifest.json` (`11,580` total unique fonts across `16` packs, `906.23 MB` compressed).
+
 ## [1.0.3] - 2026-12-24 (Compatible with Fontivo Desktop v1.2.2)
 
 ### Added
