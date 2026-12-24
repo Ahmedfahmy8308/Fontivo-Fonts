@@ -70,11 +70,20 @@ def check_manifest_urls(manifest, repo_name, version):
 
     packages = manifest.get("packages", {})
     pkg_items = list(packages.values()) if isinstance(packages, dict) else list(packages)
+    has_curated = any(p.get("curated") or p.get("additive") for p in pkg_items)
     for p in pkg_items:
         expected_url = f"{expected_base_url}/{p['fileName']}"
-        if p.get("url") != expected_url:
+        actual_url = p.get("url")
+        # Support additive releases where base packs remain on v1.0.3 while curated packs ship on v{clean_version}
+        if has_curated and not (p.get("curated") or p.get("additive")):
+            legacy_url = f"https://github.com/{repo_name}/releases/download/v1.0.3/{p['fileName']}"
+            if actual_url not in (expected_url, legacy_url):
+                mismatches.append(
+                    f"package '{p.get('id', p['fileName'])}' URL mismatch: expected '{expected_url}' or '{legacy_url}', found '{actual_url}'"
+                )
+        elif actual_url != expected_url:
             mismatches.append(
-                f"package '{p.get('id', p['fileName'])}' URL mismatch: expected '{expected_url}', found '{p.get('url')}'"
+                f"package '{p.get('id', p['fileName'])}' URL mismatch: expected '{expected_url}', found '{actual_url}'"
             )
 
     return mismatches
@@ -303,6 +312,9 @@ def main(argv=None, root_dir=None):
             fname = p["fileName"]
             zp = build_dir / fname
             if not zp.exists():
+                # When --tag is explicitly passed in CI release-provenance, only require assets belonging to that tag
+                if args.tag and f"/{tag}/" not in (p.get("url") or ""):
+                    continue
                 print(f"  [-] Missing package archive: {zp.name}")
                 missing += 1
                 continue

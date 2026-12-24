@@ -1,30 +1,30 @@
 {
   "schemaVersion": "1.0.0",
-  "libraryVersion": "1.0.3",
+  "libraryVersion": "1.0.4",
   "metadataRevision": 1,
   "releaseDate": "2026-12-24",
   "minimumFontivoAppVersion": "1.0.0",
   "recommendedFontivoAppVersion": "1.2.1",
-  "packageBaseUrl": "https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/download/v1.0.3",
-  "metadataBaseUrl": "https://raw.githubusercontent.com/Ahmedfahmy8308/Fontivo-Fonts/v1.0.3/Metadata",
+  "packageBaseUrl": "https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/download/v1.0.4",
+  "metadataBaseUrl": "https://raw.githubusercontent.com/Ahmedfahmy8308/Fontivo-Fonts/v1.0.4/Metadata",
   "summary": {
-    "totalUniqueFonts": 10939,
+    "totalUniqueFonts": 11580,
     "totalFamilies": 4430,
-    "totalPackages": 15,
-    "totalCompressedSizeBytes": 905982558,
-    "totalUncompressedSizeBytes": 1762816362
+    "totalPackages": 16,
+    "totalCompressedSizeBytes": 950250576,
+    "totalUncompressedSizeBytes": 1857447534
   },
   "collections": {
     "fontivo-essential": {
       "id": "fontivo-essential",
       "name": "Fontivo Unified Typography",
       "type": "base",
-      "version": "1.0.3",
-      "fontCount": 10939,
+      "version": "1.0.4",
+      "fontCount": 11580,
       "familyCount": 4430,
-      "packageCount": 15,
-      "totalCompressedSizeBytes": 905982558,
-      "totalUncompressedSizeBytes": 1762816362,
+      "packageCount": 16,
+      "totalCompressedSizeBytes": 950250576,
+      "totalUncompressedSizeBytes": 1857447534,
       "packageIds": [
         "pack-essential-001",
         "pack-essential-002",
@@ -40,7 +40,8 @@
         "pack-essential-012",
         "pack-essential-013",
         "pack-essential-014",
-        "pack-essential-015"
+        "pack-essential-015",
+        "pack-essential-016"
       ],
       "tags": [
         "base",
@@ -228,6 +229,21 @@
       "compressedSizeBytes": 2046521,
       "uncompressedSizeBytes": 3727604,
       "sha256": "3df19618747eef5be3dd576fa962cc912db4c83155e730932b7d163a414a1a5c",
+      "format": "zip"
+    },
+    "pack-essential-016": {
+      "id": "pack-essential-016",
+      "fileName": "fontivo-essential-016.zip",
+      "collectionId": "fontivo-essential",
+      "version": "1.0.4",
+      "category": "multilingual",
+      "curated": true,
+      "url": "https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/download/v1.0.4/fontivo-essential-016.zip",
+      "fontCount": 641,
+      "familyCount": 139,
+      "compressedSizeBytes": 44268018,
+      "uncompressedSizeBytes": 94631172,
+      "sha256": "26a8cfb9ed7d604b7f114113d55e1e839b1360bb025e376d9d9f6d315dd230cd",
       "format": "zip"
     }
   }

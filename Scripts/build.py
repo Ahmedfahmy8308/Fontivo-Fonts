@@ -158,7 +158,12 @@ def select_target_package(clean_rel: str, packages_catalog: dict, package_file_m
       5. Pick the least-loaded candidate package (smallest byte size, then fewest fonts,
          then lexicographically first package ID).
     """
-    cand_pids = sorted(packages_catalog.keys())
+    cand_pids = sorted(
+        pid for pid, p in packages_catalog.items()
+        if not (p.get("curated") or p.get("additive"))
+    )
+    if not cand_pids:
+        cand_pids = sorted(packages_catalog.keys())
     if not cand_pids:
         raise ValueError("No packages defined in packages_catalog")
     if len(cand_pids) == 1:

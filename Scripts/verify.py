@@ -414,7 +414,11 @@ class TestRunner:
 
         for pid, p in packages.items():
             expected_url = f"{expected_base_url}/{p['fileName']}"
-            if p.get("url") != expected_url:
+            legacy_url = f"https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/download/v1.0.3/{p['fileName']}"
+            if p.get("curated") or p.get("additive"):
+                if p.get("url") != expected_url:
+                    urls_valid = False
+            elif p.get("url") not in (expected_url, legacy_url):
                 urls_valid = False
             zip_p = BUILD / p["fileName"]
             if not zip_p.exists():

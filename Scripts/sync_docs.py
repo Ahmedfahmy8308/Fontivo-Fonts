@@ -40,6 +40,7 @@ PACKAGE_CATEGORIES = {
     "pack-essential-013": ("Urdu Typography — Part III (Calligraphic & Sans)", "Urdu Typography — Part III (Calligraphic & Sans)"),
     "pack-essential-014": ("Urdu Typography — Part IV (Display & Condensed)", "Urdu Typography — Part IV (Display & Condensed)"),
     "pack-essential-015": ("Mixed Supplementary Pack (Arabic, Latin & Persian)", "Mixed Supplementary Pack (Arabic, Latin & Persian)"),
+    "pack-essential-016": ("Essential Designer 800 (139 Open-Licensed UI, Branding, Motion, Arabic & Dev Families)", "Essential Designer 800 (139 Open-Licensed Families)"),
 }
 
 def sync_documentation():

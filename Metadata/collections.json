@@ -3,12 +3,12 @@
     "id": "fontivo-essential",
     "name": "Fontivo Unified Typography",
     "type": "base",
-    "version": "1.0.3",
-    "fontCount": 10939,
+    "version": "1.0.4",
+    "fontCount": 11580,
     "familyCount": 4430,
-    "packageCount": 15,
-    "totalCompressedSizeBytes": 905982558,
-    "totalUncompressedSizeBytes": 1762816362,
+    "packageCount": 16,
+    "totalCompressedSizeBytes": 950250576,
+    "totalUncompressedSizeBytes": 1857447534,
     "packageIds": [
       "pack-essential-001",
       "pack-essential-002",
@@ -24,7 +24,8 @@
       "pack-essential-012",
       "pack-essential-013",
       "pack-essential-014",
-      "pack-essential-015"
+      "pack-essential-015",
+      "pack-essential-016"
     ],
     "tags": [
       "base",

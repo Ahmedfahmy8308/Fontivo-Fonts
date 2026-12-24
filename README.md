@@ -82,7 +82,8 @@ The collection is partitioned into 15 independent distribution packages (`864.01
 | `fontivo-essential-013.zip` | 372 | Urdu Typography — Part III (Calligraphic & Sans) |
 | `fontivo-essential-014.zip` | 395 | Urdu Typography — Part IV (Display & Condensed) |
 | `fontivo-essential-015.zip` | 20 | Mixed Supplementary Pack (Arabic, Latin & Persian) |
-| **Total** | **10,939** | **Curated Production Typography Collection (864.0 MB)** |
+| `fontivo-essential-016.zip` | 641 | Essential Designer 800 (139 Open-Licensed Families) |
+| **Total** | **11,580** | **Curated Production Typography Collection (906.2 MB)** |
 
 All packages are available under [GitHub Releases](https://github.com/Ahmedfahmy8308/Fontivo-Fonts/releases/tag/v1.0.3).
 

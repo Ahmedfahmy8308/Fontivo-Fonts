@@ -61,15 +61,20 @@ jobs:
           families = json.loads(Path("Metadata/families.json").read_text("utf-8-sig"))
           fonts = json.loads(Path("Metadata/fonts.json").read_text("utf-8-sig"))
 
+          additive_fonts = sum(
+              p.get("fontCount", 0)
+              for p in manifest["packages"].values()
+              if p.get("curated") or p.get("additive")
+          )
           assert len(manifest["packages"]) == len(packages), "Package count mismatch"
           assert manifest["summary"]["totalFamilies"] == len(families), (
               f"Family count mismatch: manifest={manifest['summary']['totalFamilies']} vs families.json={len(families)}"
           )
-          assert manifest["summary"]["totalUniqueFonts"] == len(fonts), (
-              f"Font count mismatch: manifest={manifest['summary']['totalUniqueFonts']} vs fonts.json={len(fonts)}"
+          assert manifest["summary"]["totalUniqueFonts"] == len(fonts) + additive_fonts, (
+              f"Font count mismatch: manifest={manifest['summary']['totalUniqueFonts']} vs fonts.json+additive={len(fonts) + additive_fonts}"
           )
           assert collections["fontivo-essential"]["familyCount"] == len(families), "Collection familyCount mismatch"
-          print(f"[+] Verified {len(fonts):,} fonts, {len(families):,} families, {len(packages)} packages.")
+          print(f"[+] Verified {len(fonts):,} canonical + {additive_fonts:,} curated fonts, {len(families):,} families, {len(packages)} packages.")
           EOF
 
   release-provenance:
