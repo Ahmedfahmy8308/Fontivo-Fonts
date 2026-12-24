@@ -1,0 +1,1689 @@
+{
+  "schemaVersion": "1.0.0",
+  "profileId": "essential-designer-800",
+  "nameEn": "Essential Designer 800",
+  "nameAr": "حزمة المصمم الأساسية (~800 خط)",
+  "libraryVersion": "1.0.3",
+  "targetTotalWorkstationFonts": 1000,
+  "windowsCoreEstimate": 200,
+  "essentialTargetFonts": 800,
+  "summary": {
+    "totalCatalogFamilies": 139,
+    "matchedFamiliesInLibrary": 41,
+    "matchedFontsInLibrary": 454,
+    "missingFamiliesRequiringOnlineFetch": 98,
+    "packsContainingEssentialFonts": [
+      "pack-essential-001",
+      "pack-essential-002",
+      "pack-essential-003",
+      "pack-essential-004",
+      "pack-essential-005",
+      "pack-essential-007",
+      "pack-essential-008",
+      "pack-essential-009",
+      "pack-essential-010",
+      "pack-essential-011",
+      "pack-essential-012",
+      "pack-essential-013",
+      "pack-essential-014"
+    ]
+  },
+  "categories": [
+    {
+      "id": "ui_ux",
+      "nameEn": "UI/UX & Frontend",
+      "nameAr": "واجهات المستخدم وتطوير الويب",
+      "descriptionEn": "High-legibility sans-serifs engineered for web apps, dashboards, Figma design systems, and crisp UI typography.",
+      "descriptionAr": "خطوط عصرية فائقة الوضوح لتصميم واجهات المستخدم، التطبيقات، لوحات التحكم، ومشاريع Figma والويب.",
+      "familyCount": 30,
+      "estimatedFonts": 180,
+      "matchedFamilyCount": 7,
+      "matchedFontCount": 81,
+      "families": [
+        {
+          "name": "Inter",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Plus Jakarta Sans",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-55c5aa79268b9797"
+          ],
+          "stylesCount": 2,
+          "packageIds": [
+            "pack-essential-009"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Plus Jakarta Sans/Plus Jakarta Sans-Italic.ttf",
+            "Library/Latin/Families/Plus Jakarta Sans/Plus Jakarta Sans-Regular.ttf"
+          ]
+        },
+        {
+          "name": "DM Sans",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-9108fbd9a5a58e0f"
+          ],
+          "stylesCount": 18,
+          "packageIds": [
+            "pack-essential-004"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/DM Sans/DM Sans-Black.ttf",
+            "Library/Latin/Families/DM Sans/DM Sans-BlackItalic.ttf",
+            "Library/Latin/Families/DM Sans/DM Sans-Bold.ttf",
+            "Library/Latin/Families/DM Sans/DM Sans-BoldItalic.ttf",
+            "Library/Latin/Families/DM Sans/DM Sans-ExtraBold.ttf",
+            "Library/Latin/Families/DM Sans/DM Sans-ExtraBoldItalic.ttf",
+            "Library/Latin/Families/DM Sans/DM Sans-ExtraLight.ttf",
+            "Library/Latin/Families/DM Sans/DM Sans-ExtraLightItalic.ttf"
+          ]
+        },
+        {
+          "name": "Geist",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Roboto",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-26c12a414c33bdbb"
+          ],
+          "stylesCount": 16,
+          "packageIds": [
+            "pack-essential-003"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Roboto/Roboto-Black.ttf",
+            "Library/Latin/Families/Roboto/Roboto-BlackItalic.ttf",
+            "Library/Latin/Families/Roboto/Roboto-Bold.ttf",
+            "Library/Latin/Families/Roboto/Roboto-BoldCondensed.ttf",
+            "Library/Latin/Families/Roboto/Roboto-BoldCondensedItalic.ttf",
+            "Library/Latin/Families/Roboto/Roboto-BoldItalic.ttf",
+            "Library/Latin/Families/Roboto/Roboto-Condensed.ttf",
+            "Library/Latin/Families/Roboto/Roboto-CondensedItalic.ttf"
+          ]
+        },
+        {
+          "name": "Open Sans",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-d6ffc9f92af14131"
+          ],
+          "stylesCount": 10,
+          "packageIds": [
+            "pack-essential-009"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Open Sans/Open Sans-Bold.ttf",
+            "Library/Latin/Families/Open Sans/Open Sans-BoldItalic.ttf",
+            "Library/Latin/Families/Open Sans/Open Sans-ExtraBold.ttf",
+            "Library/Latin/Families/Open Sans/Open Sans-ExtraBoldItalic.ttf",
+            "Library/Latin/Families/Open Sans/Open Sans-Italic.ttf",
+            "Library/Latin/Families/Open Sans/Open Sans-Light.ttf",
+            "Library/Latin/Families/Open Sans/Open Sans-LightItalic.ttf",
+            "Library/Latin/Families/Open Sans/Open Sans-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Lato",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-22ab4cafea0cdc32"
+          ],
+          "stylesCount": 3,
+          "packageIds": [
+            "pack-essential-009"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Lato/Lato-Black.ttf",
+            "Library/Latin/Families/Lato/Lato-Bold.ttf",
+            "Library/Latin/Families/Lato/Lato-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Work Sans",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Manrope",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Public Sans",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Instrument Sans",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Figtree",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Onest",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Urbanist",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Outfit",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Rubik",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-f622fd9d6b309d77"
+          ],
+          "stylesCount": 18,
+          "packageIds": [
+            "pack-essential-009",
+            "pack-essential-010"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Rubik/Rubik-Black.ttf",
+            "Library/Latin/Families/Rubik/Rubik-BlackItalic.ttf",
+            "Library/Latin/Families/Rubik/Rubik-LightItalic.ttf",
+            "Library/Latin/Families/Rubik/Rubik-MediumItalic.ttf",
+            "Library/Persian/Families/Rubik/Rubik-Black.ttf",
+            "Library/Persian/Families/Rubik/Rubik-BlackItalic.ttf",
+            "Library/Persian/Families/Rubik/Rubik-Bold.ttf",
+            "Library/Persian/Families/Rubik/Rubik-BoldItalic.ttf"
+          ]
+        },
+        {
+          "name": "Nunito Sans",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts",
+          "relatedLibraryFamilies": [
+            "Nunito"
+          ]
+        },
+        {
+          "name": "Mulish",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-8755bb1d26390eb9"
+          ],
+          "stylesCount": 14,
+          "packageIds": [
+            "pack-essential-008"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Mulish/Mulish-Black.ttf",
+            "Library/Latin/Families/Mulish/Mulish-BlackItalic.ttf",
+            "Library/Latin/Families/Mulish/Mulish-Bold.ttf",
+            "Library/Latin/Families/Mulish/Mulish-BoldItalic.ttf",
+            "Library/Latin/Families/Mulish/Mulish-ExtraBold.ttf",
+            "Library/Latin/Families/Mulish/Mulish-ExtraBoldItalic.ttf",
+            "Library/Latin/Families/Mulish/Mulish-ExtraLight.ttf",
+            "Library/Latin/Families/Mulish/Mulish-ExtraLightItalic.ttf"
+          ]
+        },
+        {
+          "name": "Albert Sans",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Be Vietnam Pro",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "IBM Plex Sans",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Source Sans 3",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts",
+          "relatedLibraryFamilies": [
+            "Source Sans Pro"
+          ]
+        },
+        {
+          "name": "Noto Sans",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Atkinson Hyperlegible",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Lexend",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Cabin",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts",
+          "relatedLibraryFamilies": [
+            "Cabin Condensed"
+          ]
+        },
+        {
+          "name": "Karla",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Barlow",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Hind",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Heebo",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        }
+      ]
+    },
+    {
+      "id": "graphic_branding",
+      "nameEn": "Graphic Design & Branding",
+      "nameAr": "الجرافيك والهويات البصرية",
+      "descriptionEn": "Expressive geometric display sans and editorial serifs for visual identities, logos, posters, social media, and print.",
+      "descriptionAr": "خطوط احترافية للهويات البصرية، الشعارات، البوسترات، السوشيال ميديا، والمطبوعات الإعلانية والتحريرية.",
+      "familyCount": 40,
+      "estimatedFonts": 240,
+      "matchedFamilyCount": 8,
+      "matchedFontCount": 144,
+      "families": [
+        {
+          "name": "Montserrat",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-127bcfe9766058c9"
+          ],
+          "stylesCount": 72,
+          "packageIds": [
+            "pack-essential-007"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Montserrat/Montserrat-Black-2.ttf",
+            "Library/Latin/Families/Montserrat/Montserrat-Black-3.ttf",
+            "Library/Latin/Families/Montserrat/Montserrat-Black.otf",
+            "Library/Latin/Families/Montserrat/Montserrat-Black.ttf",
+            "Library/Latin/Families/Montserrat/Montserrat-BlackItalic-2.ttf",
+            "Library/Latin/Families/Montserrat/Montserrat-BlackItalic-3.ttf",
+            "Library/Latin/Families/Montserrat/Montserrat-BlackItalic.otf",
+            "Library/Latin/Families/Montserrat/Montserrat-BlackItalic.ttf"
+          ]
+        },
+        {
+          "name": "Poppins",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-bd3edbd6ee8c179d"
+          ],
+          "stylesCount": 18,
+          "packageIds": [
+            "pack-essential-005"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Poppins/Poppins-Black.ttf",
+            "Library/Latin/Families/Poppins/Poppins-BlackItalic.ttf",
+            "Library/Latin/Families/Poppins/Poppins-Bold.ttf",
+            "Library/Latin/Families/Poppins/Poppins-BoldItalic.ttf",
+            "Library/Latin/Families/Poppins/Poppins-ExtraBold.ttf",
+            "Library/Latin/Families/Poppins/Poppins-ExtraBoldItalic.ttf",
+            "Library/Latin/Families/Poppins/Poppins-ExtraLight.ttf",
+            "Library/Latin/Families/Poppins/Poppins-ExtraLightItalic.ttf"
+          ]
+        },
+        {
+          "name": "Raleway",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-f39ce23d6ce54e45"
+          ],
+          "stylesCount": 28,
+          "packageIds": [
+            "pack-essential-002"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Raleway/Raleway-Black.ttf",
+            "Library/Latin/Families/Raleway/Raleway-BlackItalic.ttf",
+            "Library/Latin/Families/Raleway/Raleway-Bold-2.ttf",
+            "Library/Latin/Families/Raleway/Raleway-Bold.ttf",
+            "Library/Latin/Families/Raleway/Raleway-BoldItalic.ttf",
+            "Library/Latin/Families/Raleway/Raleway-ExtraBold-2.ttf",
+            "Library/Latin/Families/Raleway/Raleway-ExtraBold.ttf",
+            "Library/Latin/Families/Raleway/Raleway-ExtraBoldItalic.ttf"
+          ]
+        },
+        {
+          "name": "Space Grotesk",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Syne",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Sora",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Epilogue",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Red Hat Display",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Bricolage Grotesque",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Archivo",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Jost",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Quicksand",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-c7df4b55bf83a8a5"
+          ],
+          "stylesCount": 7,
+          "packageIds": [
+            "pack-essential-009"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Quicksand/Quicksand-Bold.otf",
+            "Library/Latin/Families/Quicksand/Quicksand-BoldItalic.otf",
+            "Library/Latin/Families/Quicksand/Quicksand-Dash.otf",
+            "Library/Latin/Families/Quicksand/Quicksand-Italic.otf",
+            "Library/Latin/Families/Quicksand/Quicksand-Light.otf",
+            "Library/Latin/Families/Quicksand/Quicksand-LightItalic.otf",
+            "Library/Latin/Families/Quicksand/Quicksand-Regular.otf"
+          ]
+        },
+        {
+          "name": "Exo 2",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Titillium Web",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Prompt",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Kanit",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Chivo",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Commissioner",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Satoshi",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Cabinet Grotesk",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "General Sans",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Clash Display",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Playfair Display",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-630165e7ad188e25"
+          ],
+          "stylesCount": 8,
+          "packageIds": [
+            "pack-essential-002"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Playfair Display/Playfair Display-Black.ttf",
+            "Library/Latin/Families/Playfair Display/Playfair Display-BlackItalic.ttf",
+            "Library/Latin/Families/Playfair Display/Playfair Display-Bold.ttf",
+            "Library/Latin/Families/Playfair Display/Playfair Display-BoldItalic.ttf",
+            "Library/Latin/Families/Playfair Display/Playfair Display-Italic-2.ttf",
+            "Library/Latin/Families/Playfair Display/Playfair Display-Italic.ttf",
+            "Library/Latin/Families/Playfair Display/Playfair Display-Regular-2.ttf",
+            "Library/Latin/Families/Playfair Display/Playfair Display-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Cormorant Garamond",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts",
+          "relatedLibraryFamilies": [
+            "Cormorant"
+          ]
+        },
+        {
+          "name": "Fraunces",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Bodoni Moda",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Cinzel",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-1cc364db0d2c2787"
+          ],
+          "stylesCount": 6,
+          "packageIds": [
+            "pack-essential-007"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Cinzel/Cinzel-Black.otf",
+            "Library/Latin/Families/Cinzel/Cinzel-Black.ttf",
+            "Library/Latin/Families/Cinzel/Cinzel-Bold.otf",
+            "Library/Latin/Families/Cinzel/Cinzel-Bold.ttf",
+            "Library/Latin/Families/Cinzel/Cinzel-Regular.otf",
+            "Library/Latin/Families/Cinzel/Cinzel-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Libre Baskerville",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Merriweather",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Lora",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "EB Garamond",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-f815d4136d986047"
+          ],
+          "stylesCount": 4,
+          "packageIds": [
+            "pack-essential-007"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/EB Garamond/EB Garamond-12.otf",
+            "Library/Latin/Families/EB Garamond/EB Garamond-12.ttf",
+            "Library/Latin/Families/EB Garamond/EB Garamond-12Italic.otf",
+            "Library/Latin/Families/EB Garamond/EB Garamond-12Italic.ttf"
+          ]
+        },
+        {
+          "name": "DM Serif Display",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Crimson Pro",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Source Serif 4",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Spectral",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Bitter",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Newsreader",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Prata",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-f8746f671a495b29"
+          ],
+          "stylesCount": 1,
+          "packageIds": [
+            "pack-essential-009"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Prata/Prata-Regular.otf"
+          ]
+        },
+        {
+          "name": "Instrument Serif",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Zodiak",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        }
+      ]
+    },
+    {
+      "id": "motion_video",
+      "nameEn": "Motion Graphics & Video",
+      "nameAr": "المونتاج والموشن جرافيكس",
+      "descriptionEn": "Bold condensed headlines, kinetic display faces, and kinetic scripts built for Premiere Pro, After Effects, and thumbnails.",
+      "descriptionAr": "خطوط عناوين قوية وواضحة ومميزة للمونتاج، الموشن جرافيكس، After Effects، وPremiere وصور المصغّرات.",
+      "familyCount": 25,
+      "estimatedFonts": 100,
+      "matchedFamilyCount": 4,
+      "matchedFontCount": 32,
+      "families": [
+        {
+          "name": "Bebas Neue",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-81137e30adc8e381"
+          ],
+          "stylesCount": 9,
+          "packageIds": [
+            "pack-essential-005"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Bebas Neue/Bebas Neue-Bold.otf",
+            "Library/Latin/Families/Bebas Neue/Bebas Neue-Bold.ttf",
+            "Library/Latin/Families/Bebas Neue/Bebas Neue-Light.otf",
+            "Library/Latin/Families/Bebas Neue/Bebas Neue-Regular-2.otf",
+            "Library/Latin/Families/Bebas Neue/Bebas Neue-Regular-3.otf",
+            "Library/Latin/Families/Bebas Neue/Bebas Neue-Regular-4.otf",
+            "Library/Latin/Families/Bebas Neue/Bebas Neue-Regular.otf",
+            "Library/Latin/Families/Bebas Neue/Bebas Neue-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Oswald",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-b1b7b42d2fd0c2c0"
+          ],
+          "stylesCount": 13,
+          "packageIds": [
+            "pack-essential-008"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Oswald/Oswald-Bold-2.ttf",
+            "Library/Latin/Families/Oswald/Oswald-Bold.ttf",
+            "Library/Latin/Families/Oswald/Oswald-ExtraLight-2.ttf",
+            "Library/Latin/Families/Oswald/Oswald-Heavy-2.ttf",
+            "Library/Latin/Families/Oswald/Oswald-Heavy.ttf",
+            "Library/Latin/Families/Oswald/Oswald-Light-2.ttf",
+            "Library/Latin/Families/Oswald/Oswald-Light.ttf",
+            "Library/Latin/Families/Oswald/Oswald-Medium-2.ttf"
+          ]
+        },
+        {
+          "name": "Anton",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-42972c1b3e85cfd0"
+          ],
+          "stylesCount": 2,
+          "packageIds": [
+            "pack-essential-007"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Anton/Anton-Regular-2.ttf",
+            "Library/Latin/Families/Anton/Anton-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Antonio",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Barlow Condensed",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Big Shoulders Display",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "League Gothic",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Teko",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Staatliches",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Fjalla One",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Bungee",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Black Ops One",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Righteous",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Russo One",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Chakra Petch",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Montserrat Alternates",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Archivo Black",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Unbounded",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-74e26eae4a94aaa0"
+          ],
+          "stylesCount": 8,
+          "packageIds": [
+            "pack-essential-007"
+          ],
+          "sampleFiles": [
+            "Library/Latin/Families/Unbounded/Unbounded-Black.ttf",
+            "Library/Latin/Families/Unbounded/Unbounded-Bold.ttf",
+            "Library/Latin/Families/Unbounded/Unbounded-ExtraBold.ttf",
+            "Library/Latin/Families/Unbounded/Unbounded-ExtraLight.ttf",
+            "Library/Latin/Families/Unbounded/Unbounded-Light.ttf",
+            "Library/Latin/Families/Unbounded/Unbounded-Medium.ttf",
+            "Library/Latin/Families/Unbounded/Unbounded-Regular.ttf",
+            "Library/Latin/Families/Unbounded/Unbounded-SemiBold.ttf"
+          ]
+        },
+        {
+          "name": "Dela Gothic One",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Secular One",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Alfa Slab One",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Paytone One",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Permanent Marker",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Pacifico",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Caveat",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        }
+      ]
+    },
+    {
+      "id": "arabic_essential",
+      "nameEn": "Arabic Design & Typography",
+      "nameAr": "الخطوط العربية الأساسية للتصميم",
+      "descriptionEn": "Curated modern Arabic Kufi, Naskh, Ruqaa, and editorial families for bilingual branding, social posts, and UI.",
+      "descriptionAr": "أهم الخطوط العربية الحديثة والكوفية والنسخية والرقعة للهويات البصرية، السوشيال ميديا، وتصميم الواجهات العربية.",
+      "familyCount": 34,
+      "estimatedFonts": 204,
+      "matchedFamilyCount": 22,
+      "matchedFontCount": 197,
+      "families": [
+        {
+          "name": "IBM Plex Sans Arabic",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-49ed3a55e4045ebc"
+          ],
+          "stylesCount": 20,
+          "packageIds": [
+            "pack-essential-012"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/IBM Plex Sans Arabic/IBM Plex Sans Arabic-Bold-2.ttf",
+            "Library/Urdu/Families/IBM Plex Sans Arabic/IBM Plex Sans Arabic-Bold-3.ttf",
+            "Library/Urdu/Families/IBM Plex Sans Arabic/IBM Plex Sans Arabic-Bold.ttf",
+            "Library/Urdu/Families/IBM Plex Sans Arabic/IBM Plex Sans Arabic-ExtraLight-2.ttf",
+            "Library/Urdu/Families/IBM Plex Sans Arabic/IBM Plex Sans Arabic-ExtraLight-3.ttf",
+            "Library/Urdu/Families/IBM Plex Sans Arabic/IBM Plex Sans Arabic-ExtraLight.ttf",
+            "Library/Urdu/Families/IBM Plex Sans Arabic/IBM Plex Sans Arabic-Light-2.ttf",
+            "Library/Urdu/Families/IBM Plex Sans Arabic/IBM Plex Sans Arabic-Light-3.ttf"
+          ]
+        },
+        {
+          "name": "Cairo",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-62af713f580cae7e"
+          ],
+          "stylesCount": 14,
+          "packageIds": [
+            "pack-essential-014"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Cairo/Cairo-Black-2.ttf",
+            "Library/Urdu/Families/Cairo/Cairo-Bold-2.ttf",
+            "Library/Urdu/Families/Cairo/Cairo-Bold-3.ttf",
+            "Library/Urdu/Families/Cairo/Cairo-ExtraBold.ttf",
+            "Library/Urdu/Families/Cairo/Cairo-ExtraLight-2.ttf",
+            "Library/Urdu/Families/Cairo/Cairo-ExtraLight-3.ttf",
+            "Library/Urdu/Families/Cairo/Cairo-Light-2.ttf",
+            "Library/Urdu/Families/Cairo/Cairo-Light-3.ttf"
+          ]
+        },
+        {
+          "name": "Tajawal",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-38300cc0353870a2"
+          ],
+          "stylesCount": 15,
+          "packageIds": [
+            "pack-essential-001",
+            "pack-essential-010"
+          ],
+          "sampleFiles": [
+            "Library/Arabic/Families/Tajawal/Tajawal-Black.ttf",
+            "Library/Arabic/Families/Tajawal/Tajawal-Bold-2.ttf",
+            "Library/Arabic/Families/Tajawal/Tajawal-ExtraBold.ttf",
+            "Library/Arabic/Families/Tajawal/Tajawal-ExtraLight.ttf",
+            "Library/Arabic/Families/Tajawal/Tajawal-Light.ttf",
+            "Library/Arabic/Families/Tajawal/Tajawal-Medium.ttf",
+            "Library/Arabic/Families/Tajawal/Tajawal-Regular-2.ttf",
+            "Library/Arabic/Families/Tajawal/Tajawal-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Alexandria",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-39ae78ec341cd996"
+          ],
+          "stylesCount": 8,
+          "packageIds": [
+            "pack-essential-012"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Alexandria/Alexandria-Black.ttf",
+            "Library/Urdu/Families/Alexandria/Alexandria-Bold.ttf",
+            "Library/Urdu/Families/Alexandria/Alexandria-ExtraBold.ttf",
+            "Library/Urdu/Families/Alexandria/Alexandria-ExtraLight.ttf",
+            "Library/Urdu/Families/Alexandria/Alexandria-Medium.ttf",
+            "Library/Urdu/Families/Alexandria/Alexandria-Regular.ttf",
+            "Library/Urdu/Families/Alexandria/Alexandria-SemiBold.ttf",
+            "Library/Urdu/Families/Alexandria/Alexandria-Thin.ttf"
+          ]
+        },
+        {
+          "name": "Readex Pro",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Noto Sans Arabic",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts",
+          "relatedLibraryFamilies": [
+            "Noto Sans Arabic ExtraCondensed"
+          ]
+        },
+        {
+          "name": "Noto Kufi Arabic",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-e15113c929cd6fc8"
+          ],
+          "stylesCount": 14,
+          "packageIds": [
+            "pack-essential-013"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Noto Kufi Arabic/Noto Kufi Arabic-Black.ttf",
+            "Library/Urdu/Families/Noto Kufi Arabic/Noto Kufi Arabic-Bold-2.ttf",
+            "Library/Urdu/Families/Noto Kufi Arabic/Noto Kufi Arabic-Bold-3.ttf",
+            "Library/Urdu/Families/Noto Kufi Arabic/Noto Kufi Arabic-Bold.ttf",
+            "Library/Urdu/Families/Noto Kufi Arabic/Noto Kufi Arabic-ExtraBold.ttf",
+            "Library/Urdu/Families/Noto Kufi Arabic/Noto Kufi Arabic-ExtraLight.ttf",
+            "Library/Urdu/Families/Noto Kufi Arabic/Noto Kufi Arabic-Light.ttf",
+            "Library/Urdu/Families/Noto Kufi Arabic/Noto Kufi Arabic-Medium.ttf"
+          ]
+        },
+        {
+          "name": "Almarai",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-ca822ecad2e686b0"
+          ],
+          "stylesCount": 4,
+          "packageIds": [
+            "pack-essential-013"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Almarai/Almarai-Bold.ttf",
+            "Library/Urdu/Families/Almarai/Almarai-ExtraBold.ttf",
+            "Library/Urdu/Families/Almarai/Almarai-Light.ttf",
+            "Library/Urdu/Families/Almarai/Almarai-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Vazirmatn",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-2823f3d1cdf14b77"
+          ],
+          "stylesCount": 1,
+          "packageIds": [
+            "pack-essential-013"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Vazirmatn/Vazirmatn-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Changa",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-15673439a267d737"
+          ],
+          "stylesCount": 14,
+          "packageIds": [
+            "pack-essential-013"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Changa/Changa-Bold-2.ttf",
+            "Library/Urdu/Families/Changa/Changa-Bold.ttf",
+            "Library/Urdu/Families/Changa/Changa-ExtraBold-2.ttf",
+            "Library/Urdu/Families/Changa/Changa-ExtraBold.ttf",
+            "Library/Urdu/Families/Changa/Changa-ExtraLight-2.ttf",
+            "Library/Urdu/Families/Changa/Changa-ExtraLight.ttf",
+            "Library/Urdu/Families/Changa/Changa-Light-2.ttf",
+            "Library/Urdu/Families/Changa/Changa-Light.ttf"
+          ]
+        },
+        {
+          "name": "El Messiri",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-b9da3734fe2a5fd4"
+          ],
+          "stylesCount": 17,
+          "packageIds": [
+            "pack-essential-012"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/El Messiri/El Messiri-Bold-2.ttf",
+            "Library/Urdu/Families/El Messiri/El Messiri-Bold-3.ttf",
+            "Library/Urdu/Families/El Messiri/El Messiri-Bold-4.ttf",
+            "Library/Urdu/Families/El Messiri/El Messiri-Bold.otf",
+            "Library/Urdu/Families/El Messiri/El Messiri-Bold.ttf",
+            "Library/Urdu/Families/El Messiri/El Messiri-Medium-2.ttf",
+            "Library/Urdu/Families/El Messiri/El Messiri-Medium-3.ttf",
+            "Library/Urdu/Families/El Messiri/El Messiri-Medium-4.ttf"
+          ]
+        },
+        {
+          "name": "Mada",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-57d2616d988f865c"
+          ],
+          "stylesCount": 8,
+          "packageIds": [
+            "pack-essential-011"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Mada/Mada-Black.ttf",
+            "Library/Urdu/Families/Mada/Mada-Bold.ttf",
+            "Library/Urdu/Families/Mada/Mada-ExtraLight.ttf",
+            "Library/Urdu/Families/Mada/Mada-Light.ttf",
+            "Library/Urdu/Families/Mada/Mada-Medium.ttf",
+            "Library/Urdu/Families/Mada/Mada-Regular-2.ttf",
+            "Library/Urdu/Families/Mada/Mada-Regular.ttf",
+            "Library/Urdu/Families/Mada/Mada-SemiBold.ttf"
+          ]
+        },
+        {
+          "name": "Baloo Bhaijaan 2",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts",
+          "relatedLibraryFamilies": [
+            "Baloo Bhaijaan"
+          ]
+        },
+        {
+          "name": "Zain",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Marhey",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-841bcbd77169f2b4"
+          ],
+          "stylesCount": 5,
+          "packageIds": [
+            "pack-essential-012"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Marhey/Marhey-Bold.ttf",
+            "Library/Urdu/Families/Marhey/Marhey-Light.ttf",
+            "Library/Urdu/Families/Marhey/Marhey-Medium.ttf",
+            "Library/Urdu/Families/Marhey/Marhey-Regular.ttf",
+            "Library/Urdu/Families/Marhey/Marhey-SemiBold.ttf"
+          ]
+        },
+        {
+          "name": "Lalezar",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-dabacb6eccee46d6"
+          ],
+          "stylesCount": 3,
+          "packageIds": [
+            "pack-essential-013"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Lalezar/Lalezar-Regular-2.ttf",
+            "Library/Urdu/Families/Lalezar/Lalezar-Regular-3.ttf",
+            "Library/Urdu/Families/Lalezar/Lalezar-Regular.otf"
+          ]
+        },
+        {
+          "name": "Rakkas",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-91a2a78fe1ffa4a3"
+          ],
+          "stylesCount": 1,
+          "packageIds": [
+            "pack-essential-014"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Rakkas/Rakkas-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Lemonada",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-b8a45b91b7198a25"
+          ],
+          "stylesCount": 16,
+          "packageIds": [
+            "pack-essential-011"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Lemonada/Lemonada-Bold-2.ttf",
+            "Library/Urdu/Families/Lemonada/Lemonada-Bold-3.ttf",
+            "Library/Urdu/Families/Lemonada/Lemonada-Bold-4.ttf",
+            "Library/Urdu/Families/Lemonada/Lemonada-Bold.otf",
+            "Library/Urdu/Families/Lemonada/Lemonada-Bold.ttf",
+            "Library/Urdu/Families/Lemonada/Lemonada-Light-2.ttf",
+            "Library/Urdu/Families/Lemonada/Lemonada-Light-3.ttf",
+            "Library/Urdu/Families/Lemonada/Lemonada-Light.ttf"
+          ]
+        },
+        {
+          "name": "Kufam",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-ebc4bf11674adf56"
+          ],
+          "stylesCount": 22,
+          "packageIds": [
+            "pack-essential-001",
+            "pack-essential-014"
+          ],
+          "sampleFiles": [
+            "Library/Arabic/Families/Kufam/Kufam-Bold.otf",
+            "Library/Arabic/Families/Kufam/Kufam-Regular.otf",
+            "Library/Urdu/Families/Kufam/Kufam-Black.ttf",
+            "Library/Urdu/Families/Kufam/Kufam-BlackItalic.ttf",
+            "Library/Urdu/Families/Kufam/Kufam-Bold-2.ttf",
+            "Library/Urdu/Families/Kufam/Kufam-Bold-3.ttf",
+            "Library/Urdu/Families/Kufam/Kufam-Bold-4.ttf",
+            "Library/Urdu/Families/Kufam/Kufam-BoldItalic-2.ttf"
+          ]
+        },
+        {
+          "name": "Aref Ruqaa",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-0f7f758cb483df1b"
+          ],
+          "stylesCount": 8,
+          "packageIds": [
+            "pack-essential-013"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Aref Ruqaa/Aref Ruqaa-Bold-2.ttf",
+            "Library/Urdu/Families/Aref Ruqaa/Aref Ruqaa-Bold-3.ttf",
+            "Library/Urdu/Families/Aref Ruqaa/Aref Ruqaa-Bold-4.ttf",
+            "Library/Urdu/Families/Aref Ruqaa/Aref Ruqaa-Bold.ttf",
+            "Library/Urdu/Families/Aref Ruqaa/Aref Ruqaa-Regular-2.ttf",
+            "Library/Urdu/Families/Aref Ruqaa/Aref Ruqaa-Regular-3.ttf",
+            "Library/Urdu/Families/Aref Ruqaa/Aref Ruqaa-Regular-4.ttf",
+            "Library/Urdu/Families/Aref Ruqaa/Aref Ruqaa-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Reem Kufi",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-d821b41c2283f053"
+          ],
+          "stylesCount": 3,
+          "packageIds": [
+            "pack-essential-013"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Reem Kufi/Reem Kufi-Regular-2.ttf",
+            "Library/Urdu/Families/Reem Kufi/Reem Kufi-Regular.otf",
+            "Library/Urdu/Families/Reem Kufi/Reem Kufi-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Reem Kufi Fun",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Gulzar",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Handjet",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Amiri",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-b24c423577eb7d2c"
+          ],
+          "stylesCount": 8,
+          "packageIds": [
+            "pack-essential-014"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Amiri/Amiri-Bold-2.ttf",
+            "Library/Urdu/Families/Amiri/Amiri-Bold-3.ttf",
+            "Library/Urdu/Families/Amiri/Amiri-BoldItalic-2.ttf",
+            "Library/Urdu/Families/Amiri/Amiri-BoldItalic-3.ttf",
+            "Library/Urdu/Families/Amiri/Amiri-Italic-2.ttf",
+            "Library/Urdu/Families/Amiri/Amiri-Italic-3.ttf",
+            "Library/Urdu/Families/Amiri/Amiri-Regular-2.ttf",
+            "Library/Urdu/Families/Amiri/Amiri-Regular-3.ttf"
+          ]
+        },
+        {
+          "name": "Amiri Quran",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-d6cb38cc01803df2"
+          ],
+          "stylesCount": 2,
+          "packageIds": [
+            "pack-essential-001"
+          ],
+          "sampleFiles": [
+            "Library/Arabic/Families/Amiri Quran/Amiri Quran-Regular-2.ttf",
+            "Library/Arabic/Families/Amiri Quran/Amiri Quran-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Scheherazade New",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts",
+          "relatedLibraryFamilies": [
+            "Scheherazade"
+          ]
+        },
+        {
+          "name": "Lateef",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Noto Naskh Arabic",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Harmattan",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-eb47e4abb290c5cc"
+          ],
+          "stylesCount": 2,
+          "packageIds": [
+            "pack-essential-014"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Harmattan/Harmattan-Bold.ttf",
+            "Library/Urdu/Families/Harmattan/Harmattan-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Markazi Text",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-fc958478d56380e2"
+          ],
+          "stylesCount": 10,
+          "packageIds": [
+            "pack-essential-013"
+          ],
+          "sampleFiles": [
+            "Library/Urdu/Families/Markazi Text/Markazi Text-Bold-2.ttf",
+            "Library/Urdu/Families/Markazi Text/Markazi Text-Bold.ttf",
+            "Library/Urdu/Families/Markazi Text/Markazi Text-Medium-2.ttf",
+            "Library/Urdu/Families/Markazi Text/Markazi Text-Medium.ttf",
+            "Library/Urdu/Families/Markazi Text/Markazi Text-Regular-2.ttf",
+            "Library/Urdu/Families/Markazi Text/Markazi Text-Regular-3.ttf",
+            "Library/Urdu/Families/Markazi Text/Markazi Text-Regular-4.ttf",
+            "Library/Urdu/Families/Markazi Text/Markazi Text-Regular.ttf"
+          ]
+        },
+        {
+          "name": "Mirza",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Qahiri",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Katibeh",
+          "inLibrary": true,
+          "familyIds": [
+            "fam-6e873bec2ed0291d",
+            "fam-77d3d64d77b8d836"
+          ],
+          "stylesCount": 2,
+          "packageIds": [
+            "pack-essential-010",
+            "pack-essential-011"
+          ],
+          "sampleFiles": [
+            "Library/Persian/Families/katibeh/katibeh-Regular.ttf",
+            "Library/Urdu/Families/Katibeh/Katibeh-Regular.ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monospace_dev",
+      "nameEn": "Monospace & Tech HUD",
+      "nameAr": "خطوط البرمجة والبيانات التقنية",
+      "descriptionEn": "Precision monospaced families with crisp ligatures for code editors, technical dashboards, sci-fi HUDs, and tabular data.",
+      "descriptionAr": "خطوط أحادية العرض عالية الدقة للبرمجة، المحررات، الواجهات التقنية، الجداول الرقمية، وموشن البيانات.",
+      "familyCount": 10,
+      "estimatedFonts": 76,
+      "matchedFamilyCount": 0,
+      "matchedFontCount": 0,
+      "families": [
+        {
+          "name": "JetBrains Mono",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Fira Code",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "IBM Plex Mono",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Geist Mono",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Roboto Mono",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Source Code Pro",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Space Mono",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Cascadia Code",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Inconsolata",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        },
+        {
+          "name": "Share Tech Mono",
+          "inLibrary": false,
+          "familyIds": [],
+          "stylesCount": 0,
+          "packageIds": [],
+          "sourceFallback": "google_fonts"
+        }
+      ]
+    }
+  ]
+}
