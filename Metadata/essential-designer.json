@@ -579,7 +579,7 @@
           "sourceFallback": "google_fonts"
         },
         {
-          "name": "Satoshi",
+          "name": "Josefin Sans",
           "inLibrary": false,
           "familyIds": [],
           "stylesCount": 0,
@@ -587,7 +587,7 @@
           "sourceFallback": "google_fonts"
         },
         {
-          "name": "Cabinet Grotesk",
+          "name": "League Spartan",
           "inLibrary": false,
           "familyIds": [],
           "stylesCount": 0,
@@ -595,7 +595,7 @@
           "sourceFallback": "google_fonts"
         },
         {
-          "name": "General Sans",
+          "name": "Tenor Sans",
           "inLibrary": false,
           "familyIds": [],
           "stylesCount": 0,
@@ -603,7 +603,7 @@
           "sourceFallback": "google_fonts"
         },
         {
-          "name": "Clash Display",
+          "name": "Marcellus",
           "inLibrary": false,
           "familyIds": [],
           "stylesCount": 0,
@@ -789,7 +789,7 @@
           "sourceFallback": "google_fonts"
         },
         {
-          "name": "Zodiak",
+          "name": "Abril Fatface",
           "inLibrary": false,
           "familyIds": [],
           "stylesCount": 0,
@@ -883,7 +883,7 @@
           "sourceFallback": "google_fonts"
         },
         {
-          "name": "Big Shoulders Display",
+          "name": "Big Shoulders",
           "inLibrary": false,
           "familyIds": [],
           "stylesCount": 0,
